@@ -1,6 +1,7 @@
 # Goals
 Acquire *battery cycle count* and *battery status* information without creating a user on macOS versions 13.x (Ventura) and 14.x (Sonoma)
 
+# The Process
 1. Start OS install as usual. This can be from a USB or the recovery partition, doesn't matter.
 2. Once OS install is complete, go as far as the "Data & Privacy" screen of macOS setup.
     (If the machine is DEP locked, this will be the "This machine is enrolled to blah blah blah" screen. Again, doesn't matter)
